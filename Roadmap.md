@@ -1,0 +1,16 @@
+These are features we're looking to implement in future versions of Foundation.
+
+**Want to get involved?** Check out the issues linked to each item below, or browse the ["Help Wanted"](https://github.com/zurb/foundation-emails/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) tag on our issue tracker.
+
+- Button: border radius support [#214](https://github.com/zurb/foundation-emails/issues/214)
+- Component: `<spacer>` for vertical spacing [#289](https://github.com/zurb/foundation-emails/issues/289)
+- Component: `<button>` variation that uses the bulletproof Outlook approach
+- Inliner: options to remove `class` or `id` attributes [#248](https://github.com/zurb/foundation-emails/issues/248)
+- Typography: add styles for:
+  - `<blockquote>`
+  - `<cite>`
+  - `<dl>`
+  - `<ul class="no-bullet">`
+  - `<code>`
+  - `<kbd>`
+- ZURB Stack: Litmus integration [#286](https://github.com/zurb/foundation-emails/issues/286)
