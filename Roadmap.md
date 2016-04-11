@@ -7,6 +7,7 @@ These are features we're looking to implement in future versions of Foundation.
 - Component: `<button>` variation that uses the bulletproof Outlook approach
 - Component: `<wrapper>` to target elements within, add background colors, full width sections
 - Inliner: options to remove `class` or `id` attributes [#248](https://github.com/zurb/foundation-emails/issues/248)
+- Source ordering in Inky
 - Typography: add styles for:
   - `<blockquote>`
   - `<cite>`
