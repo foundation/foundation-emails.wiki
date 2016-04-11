@@ -5,6 +5,7 @@ These are features we're looking to implement in future versions of Foundation.
 - Button: border radius support [#214](https://github.com/zurb/foundation-emails/issues/214)
 - Component: `<spacer>` for vertical spacing [#289](https://github.com/zurb/foundation-emails/issues/289)
 - Component: `<button>` variation that uses the bulletproof Outlook approach
+- Component: `<wrapper>` to target elements within, add background colors, full width sections
 - Inliner: options to remove `class` or `id` attributes [#248](https://github.com/zurb/foundation-emails/issues/248)
 - Typography: add styles for:
   - `<blockquote>`
