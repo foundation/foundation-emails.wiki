@@ -9,6 +9,7 @@ These are features we're looking to implement in future versions of Foundation.
 - Inliner: options to remove `class` or `id` attributes [#248](https://github.com/zurb/foundation-emails/issues/248)
 - Component: `<table>` for creating...tablular data?
 - Source ordering in Inky
+- Variable - small-font-size
 - Typography: add styles for:
   - `<blockquote>`
   - `<cite>`
