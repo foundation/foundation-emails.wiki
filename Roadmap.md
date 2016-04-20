@@ -25,3 +25,6 @@ These are features we're looking to implement in future versions of Foundation.
 ### Possible community projects
 - Inky Mailchimp integration
 - Inky Litmus integration
+- Automated uploading to Email Marketing Vendors (Silverpop, Campaign Monitor, MailChimp etc)
+  - No API, essentially using a headless browser and script to click through the UI. Considering this step is usually done a few times and about a 5-10min process, automating it across all emails could really speed things up.
+- npm run email my@email.com other@email.com to send test emails directly from local machine.
