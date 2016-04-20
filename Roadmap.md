@@ -18,3 +18,10 @@ These are features we're looking to implement in future versions of Foundation.
   - `<code>`
   - `<kbd>`
 - ZURB Stack: Litmus integration [#286](https://github.com/zurb/foundation-emails/issues/286)
+
+
+
+
+### Possible community projects
+- Inky Mailchimp integration
+- Inky Litmus integration
