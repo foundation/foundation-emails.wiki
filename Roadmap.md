@@ -18,6 +18,7 @@ These are features we're looking to implement in future versions of Foundation.
   - `<code>`
   - `<kbd>`
 - ZURB Stack: Litmus integration [#286](https://github.com/zurb/foundation-emails/issues/286)
+- Rails Inky version (and other similar integrations)
 
 
 
