@@ -22,6 +22,7 @@ These are features we're looking to implement in future versions of Foundation f
 **Possible community projects**
 
 - Standalone / Browser build [#33](https://github.com/zurb/inky/issues/33)
+- Spongy Grid for Inky (npm package) [Spongy Grid](http://webdesign.tutsplus.com/tutorials/creating-a-future-proof-responsive-email-without-media-queries--cms-23919)
 - Component: `<button>` variation that uses the bulletproof Outlook approach [#35](https://github.com/zurb/inky/issues/35)
 - Component: `<table>` for creating...tablular data
 - Source ordering in Inky
