@@ -21,14 +21,10 @@ These are features we're looking to implement in future versions of Foundation f
 
 **Possible community projects**
 
-- Standalone / Browser build [#33](https://github.com/zurb/inky/issues/33)
 - Spongy Grid for Inky (npm package) [Spongy Grid](http://webdesign.tutsplus.com/tutorials/creating-a-future-proof-responsive-email-without-media-queries--cms-23919)
 - Component: `<button>` variation that uses the bulletproof Outlook approach [#35](https://github.com/zurb/inky/issues/35)
 - Component: `<table>` for creating...tablular data
-- Source ordering in Inky
-- [Rails Inky version](https://github.com/zurb/inky-rb) (and other similar integrations)
 - Some type of `<hr>` component [#46](https://github.com/zurb/inky/pull/46)
-- All attributes to passed into HTML [45](https://github.com/zurb/inky/pull/45)
 - Inky Mailchimp editor integration
 - Inky Litmus editor integration
 - Inky Campaign Monitor editor integration
@@ -38,8 +34,6 @@ These are features we're looking to implement in future versions of Foundation f
 
 ### Build 
 - Inliner: options to remove `class` or `id` attributes [#248](https://github.com/zurb/foundation-emails/issues/248)
-- ZURB Stack: Litmus integration [#286](https://github.com/zurb/foundation-emails/issues/286)
-- Rails Inky version (and other similar integrations)
 - Automated uploading to Email Marketing Vendors (Silverpop, Campaign Monitor, MailChimp etc)
   - No API, essentially using a headless browser and script to click through the UI. Considering this step is usually done a few times and about a 5-10min process, automating it across all emails could really speed things up.
 - npm run email my@email.com other@email.com to send test emails directly from local machine.
@@ -49,6 +43,11 @@ These are features we're looking to implement in future versions of Foundation f
 
 ### Completed Roadmap Projects
 
+- ZURB Stack: Litmus integration [#286](https://github.com/zurb/foundation-emails/issues/286)
+- Standalone / Browser build [#33](https://github.com/zurb/inky/issues/33)
+- [Ruby Inky version](https://github.com/zurb/inky-rb) (and other similar integrations)
+- All attributes to passed into HTML [45](https://github.com/zurb/inky/pull/45)
+- Source ordering in Inky
 - Button: border radius support [#214](https://github.com/zurb/foundation-emails/issues/214)
 - Grunt version of Inky - [Grunt Inky on npm](https://www.npmjs.com/package/grunt-inky) via @Miw0
 - Perl version of Inky - [Inky Perl](https://github.com/theregister/p5-Inky) via @theregister
