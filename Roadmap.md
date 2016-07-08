@@ -11,6 +11,7 @@ These are features we're looking to implement in future versions of Foundation f
   - `<ul class="no-bullet">`
   - `<code>`
   - `<kbd>`
+- Move media queries into each component file and combine media queries on build #519
 
 ---
 
