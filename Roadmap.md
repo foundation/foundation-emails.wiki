@@ -1,7 +1,7 @@
 # Foundation For Emails Roadmap
 
 
-## 2.2.2: 10/20 RC, Full Release 11/3
+## 2.2.2: 10/20 RC, Full Release 11/10
 
 **Release Name: Great Bear**
 
